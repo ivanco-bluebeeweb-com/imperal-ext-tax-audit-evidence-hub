@@ -12,6 +12,8 @@ ITEM_STATUSES = ("missing", "received", "needs_review", "rejected", "approved_fo
 TASK_STATUSES = ("open", "in_progress", "blocked", "done")
 
 class EvidenceCase(sdl.Entity):
+    id: str = ""
+    title: str = ""
     case_name: str = ""
     organization_name: str = ""
     period: str = ""
@@ -22,9 +24,13 @@ class EvidenceCase(sdl.Entity):
     updated_at: str = ""
 
 class EvidenceCaseList(sdl.EntityList[EvidenceCase]):
+    id: str = ""
+    title: str = ""
     pass
 
 class ChecklistItem(sdl.Entity):
+    id: str = ""
+    title: str = ""
     case_id: str = ""
     label: str = ""
     description: str = ""
@@ -35,9 +41,13 @@ class ChecklistItem(sdl.Entity):
     approved_by: str = ""
 
 class ChecklistItemList(sdl.EntityList[ChecklistItem]):
+    id: str = ""
+    title: str = ""
     pass
 
 class EvidenceItem(sdl.Entity):
+    id: str = ""
+    title: str = ""
     case_id: str = ""
     checklist_item_id: str = ""
     title_text: str = ""
@@ -51,9 +61,13 @@ class EvidenceItem(sdl.Entity):
     approved_by: str = ""
 
 class EvidenceItemList(sdl.EntityList[EvidenceItem]):
+    id: str = ""
+    title: str = ""
     pass
 
 class CaseTask(sdl.Entity):
+    id: str = ""
+    title: str = ""
     case_id: str = ""
     title_text: str = ""
     assignee: str = ""
@@ -62,9 +76,13 @@ class CaseTask(sdl.Entity):
     evidence_item_id: str = ""
 
 class CaseTaskList(sdl.EntityList[CaseTask]):
+    id: str = ""
+    title: str = ""
     pass
 
 class EvidencePack(sdl.Entity):
+    id: str = ""
+    title: str = ""
     case_id: str = ""
     status: str = "draft"
     approved_by: str = ""
